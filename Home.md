@@ -1,6 +1,6 @@
 Here are some links to useful wiki pages:
 
-- [Planned Changes](/wiki/Planned-Changes)
-- [Changelog](/wiki/Changelog)
+- [Planned Changes](Planned-Changes)
+- [Changelog](Changelog)
 - [Mod List](Mod-List)
-- [Mod Version Compatibility](/wiki/Mod-Version-Compatibility)
+- [Mod Version Compatibility](Mod-Version-Compatibility)
