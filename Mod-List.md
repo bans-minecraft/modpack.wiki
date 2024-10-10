@@ -134,7 +134,7 @@ Here is a list of all the mods in the modpack (132 mods).
 - [Xaero's Minimap]
 - [Xaero's World Map]
 
-## Library Mods
+The following is a list of the library mods.
 
 - [ApothicAttributes]
 - [Architectury]
