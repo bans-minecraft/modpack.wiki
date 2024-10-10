@@ -1,168 +1,165 @@
 Here is a list of all the mods in the modpack (132 mods).
 
-- [Alex's Mobs]
-- [Amendments]
-- [Apotheosis]
-- [Aquaculture 2]
-- [Ars Creo]
-- [Ars Elemental]
-- [Ars Nouveau]
-- [Artifacts]
-- [Attribute Fix]
-- [Better Fps - Render Distance]
-- [Better Villages]
-- [BetterF3]
-- [Biomes O'Plenty]
-- [Blue Skies]
-- [BotanyPots]
-- [BotanyTrees]
-- [Bountiful]
-- [Building-Gadgets]
-- [CC Tweaked]
-- [CC:C Bridge]
-- [Canary]
-- [Cardiac]
-- [Carry On]
-- [Chipped]
-- [Chunk Loaders]
-- [Chunk Sending]
-- [Client Crafting]
-- [Clumps]
-- [Comforts]
-- [Connectivity]
-- [Construction Wand]
-- [Controlling]
-- [Crafting On A Stick]
-- [Create Additional Recipes]
-- [Create Confectionary]
-- [Create Crafts & Additions]
-- [Create Deco]
-- [Create Enchantment Industry]
-- [Create Recycle Everything]
-- [Create Slice and Dice]
-- [Create Steam and Rails]
-- [Create Stuff and Additions]
-- [Create]
-- [Creeper Overhaul]
-- [Curios]
-- [Dark Mode Everywhere]
-- [Elytra Slot]
-- [Embeddium Dynamic Lights]
-- [Embeddium Extras]
-- [Embeddium]
-- [Enchantment Descriptions]
-- [Entity Culling]
-- [Farmer's Delight]
-- [Fast Leaf Decay]
-- [FerriteCore]
-- [Fix GPU Memory Leak]
-- [Food Effect Tooltips]
-- [Framed Blocks]
-- [Freecam]
-- [Fusion]
-- [Game Menu Mod Option]
-- [Gateways To Eternity]
-- [Guard Villagers]
-- [ImmediatelyFast]
-- [Immersive Paintings]
-- [Industrial Foregoing]
-- [Iron Chests]
-- [Jade Addons]
-- [Jade]
-- [Jumpy Boats]
-- [Just Enough Items]
-- [Just Enough Resources]
-- [Krypton Reforged]
-- [Labels]
-- [Leaky Farm Leak Detection]
-- [Let Me Despawn]
-- [Light Overlay]
-- [Little Logistics]
-- [MOA DECOR ART]
-- [MOA DECOR BATH]
-- [MOA DECOR COOKERY]
-- [MOA DECOR GARDEN]
-- [MOA DECOR LIGHTS]
-- [MOA DECOR SCIENCE]
-- [Macaw's Bridges]
-- [Macaw's Doors]
-- [Macaw's Fences and Walls]
-- [Macaw's Furniture]
-- [Macaw's Lights and Lamps]
-- [Macaw's Paintings]
-- [Macaw's Paths and Pavings]
-- [Macaw's Roofs]
-- [Macaw's Windows]
-- [Measurements]
-- [Mekanism Additions]
-- [Mekanism Generators]
-- [Mekanism Tools]
-- [Mekanism]
-- [Metal Barrels]
-- [Modern Fix]
-- [Mouse Tweaks]
-- [MrCrayfish's Furniture Mod]
-- [Naturalist]
-- [Nature's Compass]
-- [Neruina]
-- [Oculus]
-- [OpenStairs]
-- [Polymorph]
-- [Quark]
-- [RSRequestify]
-- [Rechiseled Create]
-- [Rechiseled]
-- [Recipe Essentials]
-- [Refined Storage]
-- [Repair Anvil]
-- [Rubidium]
-- [Searchables]
-- [Smooth Chunk Save]
-- [Sophisticated Backpacks]
-- [Sound Physics Remastered]
-- [Storage Drawers]
-- [Straw Statues]
-- [Supplementaries]
-- [TexTrue's Embeddium Options]
-- [Tool Belt]
-- [Trash Cans]
-- [TrashSlot]
-- [Utamacraft]
-- [Villager Names]
-- [Waystones]
-- [Xaero Plus]
-- [Xaero's Minimap]
-- [Xaero's World Map]
-
-The following is a list of the library mods.
-
-- [ApothicAttributes]
-- [Architectury]
-- [Athena]
-- [Balm]
-- [Bookshelf]
-- [Caelus API]
-- [Citadel]
-- [Cloth Config v8 API]
-- [Collective]
-- [Cupboard]
-- [GeckoLib]
-- [Kambrik]
-- [Kotlin for Forge]
-- [Library Ferret]
-- [Patchouli]
-- [Placebo]
-- [Puzzles Lib]
-- [Resourceful Lib]
-- [Resourcefulconfig]
-- [Selene]
-- [Sophisticated Core]
-- [Structure Gel API]
-- [SuperMartijn642's Config Library]
-- [SuperMartijn642's Core Lib]
-- [TerraBlender]
-- [Titanium]
-- [Zeta]
+- [Alex's Mobs](#alexs-mobs)
+- [Amendments](#amendments)
+- [Apotheosis](#apotheosis)
+- [Aquaculture 2](#aquaculture-2)
+- [Ars Creo](#ars-creo)
+- [Ars Elemental](#ars-elemental)
+- [Ars Nouveau](#ars-nouveau)
+- [Artifacts](#artifacts)
+- [Attribute Fix](#attribute-fix)
+- [Better Fps - Render Distance](#better-fps---render-distance)
+- [Better Villages](#better-villages)
+- [BetterF3](#betterf3)
+- [Biomes O'Plenty](#biomes-oplenty)
+- [Blue Skies](#blue-skies)
+- [BotanyPots](#botanypots)
+- [BotanyTrees](#botanytrees)
+- [Bountiful](#bountiful)
+- [Building-Gadgets](#building-gadgets)
+- [CC Tweaked](#cc-tweaked)
+- [CC:C Bridge](#ccc-bridge)
+- [Canary](#canary)
+- [Cardiac](#cardiac)
+- [Carry On](#carry-on)
+- [Chipped](#chipped)
+- [Chunk Loaders](#chunk-loaders)
+- [Chunk Sending](#chunk-sending)
+- [Client Crafting](#client-crafting)
+- [Clumps](#clumps)
+- [Comforts](#comforts)
+- [Connectivity](#connectivity)
+- [Construction Wand](#construction-wand)
+- [Controlling](#controlling)
+- [Crafting On A Stick](#crafting-on-a-stick)
+- [Create Additional Recipes](#create-additional-recipes)
+- [Create Confectionary](#create-confectionary)
+- [Create Crafts & Additions](#create-crafts-&-additions)
+- [Create Deco](#create-deco)
+- [Create Enchantment Industry](#create-enchantment-industry)
+- [Create Recycle Everything](#create-recycle-everything)
+- [Create Slice and Dice](#create-slice-and-dice)
+- [Create Steam and Rails](#create-steam-and-rails)
+- [Create Stuff and Additions](#create-stuff-and-additions)
+- [Create](#create)
+- [Creeper Overhaul](#creeper-overhaul)
+- [Curios](#curios)
+- [Dark Mode Everywhere](#dark-mode-everywhere)
+- [Elytra Slot](#elytra-slot)
+- [Embeddium Dynamic Lights](#embeddium-dynamic-lights)
+- [Embeddium Extras](#embeddium-extras)
+- [Embeddium](#embeddium)
+- [Enchantment Descriptions](#enchantment-descriptions)
+- [Entity Culling](#entity-culling)
+- [Farmer's Delight](#farmers-delight)
+- [Fast Leaf Decay](#fast-leaf-decay)
+- [FerriteCore](#ferritecore)
+- [Fix GPU Memory Leak](#fix-gpu-memory-leak)
+- [Food Effect Tooltips](#food-effect-tooltips)
+- [Framed Blocks](#framed-blocks)
+- [Freecam](#freecam)
+- [Fusion](#fusion)
+- [Game Menu Mod Option](#game-menu-mod-option)
+- [Gateways To Eternity](#gateways-to-eternity)
+- [Guard Villagers](#guard-villagers)
+- [ImmediatelyFast](#immediatelyfast)
+- [Immersive Paintings](#immersive-paintings)
+- [Industrial Foregoing](#industrial-foregoing)
+- [Iron Chests](#iron-chests)
+- [Jade Addons](#jade-addons)
+- [Jade](#jade)
+- [Jumpy Boats](#jumpy-boats)
+- [Just Enough Items](#just-enough-items)
+- [Just Enough Resources](#just-enough-resources)
+- [Krypton Reforged](#krypton-reforged)
+- [Labels](#labels)
+- [Leaky Farm Leak Detection](#leaky-farm-leak-detection)
+- [Let Me Despawn](#let-me-despawn)
+- [Light Overlay](#light-overlay)
+- [Little Logistics](#little-logistics)
+- [MOA DECOR ART](#moa-decor-art)
+- [MOA DECOR BATH](#moa-decor-bath)
+- [MOA DECOR COOKERY](#moa-decor-cookery)
+- [MOA DECOR GARDEN](#moa-decor-garden)
+- [MOA DECOR LIGHTS](#moa-decor-lights)
+- [MOA DECOR SCIENCE](#moa-decor-science)
+- [Macaw's Bridges](#macaws-bridges)
+- [Macaw's Doors](#macaws-doors)
+- [Macaw's Fences and Walls](#macaws-fences-and-walls)
+- [Macaw's Furniture](#macaws-furniture)
+- [Macaw's Lights and Lamps](#macaws-lights-and-lamps)
+- [Macaw's Paintings](#macaws-paintings)
+- [Macaw's Paths and Pavings](#macaws-paths-and-pavings)
+- [Macaw's Roofs](#macaws-roofs)
+- [Macaw's Windows](#macaws-windows)
+- [Measurements](#measurements)
+- [Mekanism Additions](#mekanism-additions)
+- [Mekanism Generators](#mekanism-generators)
+- [Mekanism Tools](#mekanism-tools)
+- [Mekanism](#mekanism)
+- [Metal Barrels](#metal-barrels)
+- [Modern Fix](#modern-fix)
+- [Mouse Tweaks](#mouse-tweaks)
+- [MrCrayfish's Furniture Mod](#mrcrayfishs-furniture-mod)
+- [Naturalist](#naturalist)
+- [Nature's Compass](#natures-compass)
+- [Neruina](#neruina)
+- [Oculus](#oculus)
+- [OpenStairs](#openstairs)
+- [Polymorph](#polymorph)
+- [Quark](#quark)
+- [RSRequestify](#rsrequestify)
+- [Rechiseled Create](#rechiseled-create)
+- [Rechiseled](#rechiseled)
+- [Recipe Essentials](#recipe-essentials)
+- [Refined Storage](#refined-storage)
+- [Repair Anvil](#repair-anvil)
+- [Rubidium](#rubidium)
+- [Searchables](#searchables)
+- [Smooth Chunk Save](#smooth-chunk-save)
+- [Sophisticated Backpacks](#sophisticated-backpacks)
+- [Sound Physics Remastered](#sound-physics-remastered)
+- [Storage Drawers](#storage-drawers)
+- [Straw Statues](#straw-statues)
+- [Supplementaries](#supplementaries)
+- [TexTrue's Embeddium Options](#textrues-embeddium-options)
+- [Tool Belt](#tool-belt)
+- [Trash Cans](#trash-cans)
+- [TrashSlot](#trashslot)
+- [Utamacraft](#utamacraft)
+- [Villager Names](#villager-names)
+- [Waystones](#waystones)
+- [Xaero Plus](#xaero-plus)
+- [Xaero's Minimap](#xaeros-minimap)
+- [Xaero's World Map](#xaeros-world-map)
+- [ApothicAttributes](#apothicattributes)
+- [Architectury](#architectury)
+- [Athena](#athena)
+- [Balm](#balm)
+- [Bookshelf](#bookshelf)
+- [Caelus API](#caelus-api)
+- [Citadel](#citadel)
+- [Cloth Config v8 API](#cloth-config-v8-api)
+- [Collective](#collective)
+- [Cupboard](#cupboard)
+- [GeckoLib](#geckolib)
+- [Kambrik](#kambrik)
+- [Kotlin for Forge](#kotlin-for-forge)
+- [Library Ferret](#library-ferret)
+- [Patchouli](#patchouli)
+- [Placebo](#placebo)
+- [Puzzles Lib](#puzzles-lib)
+- [Resourceful Lib](#resourceful-lib)
+- [Resourcefulconfig](#resourcefulconfig)
+- [Selene](#selene)
+- [Sophisticated Core](#sophisticated-core)
+- [Structure Gel API](#structure-gel-api)
+- [SuperMartijn642's Config Library](#supermartijn642s-config-library)
+- [SuperMartijn642's Core Lib](#supermartijn642s-core-lib)
+- [TerraBlender](#terrablender)
+- [Titanium](#titanium)
+- [Zeta](#zeta)
 
 # Alex's Mobs
 
