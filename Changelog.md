@@ -139,6 +139,7 @@ The following mods have been added:
 - [Explorer's Compass](/wiki/Mod-List#explorers-compass)
 - [Forge Config Screens](/wiki/Mod-List#forge-config-screens)
 - [TACZ](/wiki/Mod-List#tacz)
+- [XNet](/wiki/Mod-List#xnet)
 
 ## 2023-02-21
 

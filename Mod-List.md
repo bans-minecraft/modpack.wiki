@@ -2686,6 +2686,22 @@ distributing information.
 
 Also see Direwolf's video explaining how it all works: https://youtu.be/ksaJgiipaOg?si=zf53zlgxoTghxl3J
 
+# XNet
+
+```
+Mod File: xnet-1.20-6.1.6.jar
+Version : 6.1.6
+Released: 2024-09-11
+```
+
+https://www.curseforge.com/minecraft/mc-mods/xnet
+
+XNet is a mod which adds a single type of cable: a networking cable. Using networking cables you can
+instantly transport items, fluids, energy, and information. The main focus of this mod is efficiency
+and flexibility. Efficiency in that it is possible to make huge cable networks (tested with two
+chests seperated by a cable of 12000 blocks long) with no lag. The cables themselves are not even
+tile entities. Flexibility in that the controller allows for really flexible configuration for
+distributing information.
 
 # Zeta
 
@@ -2699,3 +2715,4 @@ https://www.curseforge.com/minecraft/mc-mods/zeta
 
 Zeta is a comprehensive load-bearing library for Modular gameplay mods. It is built as a retooling
 of the original Quark module system and serves as a successor to AutoRegLib.
+
