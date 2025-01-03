@@ -1,4 +1,25 @@
-## 2024-12-31 (Current Version)
+## 2025-01-03 (Current Version)
+
+This version of the modpack adds some new mods:
+
+- [Alex's Caves](/wiki/Mod-List#alexs-caves)
+- [Chalk](/wiki/Mod-List#chalk)
+- [Create Central Kitchen](/wiki/Mod-List#create-central-kitchen)
+- [Create Diesel Generators](/wiki/Mod-List#create-diesel-generators)
+- [Decorative Blocks](/wiki/Mod-List#decorative-blocks)
+- [Delightful](/wiki/Mod-List#delightful)
+- [Diagonal Fences](/wiki/Mod-List#diagonal-fences)
+- [Diagonal Walls](/wiki/Mod-List#diagonal-walls)
+- [Diagonal Windows](/wiki/Mod-List#diagonal-windows)
+- [Domestication Innovcation](/wiki/Mod-List#domestication-innovation)
+- [Dungeons and Taverns](/wiki/Mod-List#dungeons-and-taverns)
+- [First Person Model](/wiki/Mod-List#first-person-model)
+- [FXNT BitsNBobs](/wiki/Mod-List#fxnt-bitsnbobs)
+- [Lootr](/wiki/Mod-List#lootr)
+- [Sophisticated Storage](/wiki/Mod-List#sophisticated-storage)
+- [Subtle Effects](/wiki/Mod-List#subtle-effects)
+
+## 2024-12-31
 
 This version of the modpack updates the forge version from 47.2.0 to [47.3.0](https:/share.blakerain.com/uploads/BlakeRain/forge-installer.jar). You
 can read about the changes in the [Forge 47.3.0 Changelog](https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.3.0/forge-1.20.1-47.3.0-changelog.txt).
@@ -134,7 +155,6 @@ The following mods have been added:
 - [Coffee Delight](/wiki/Mod-List#coffee-delight)
 - [Corn Delight](/wiki/Mod-List#corn-delight)
 - [Crafting Tweaks](/wiki/Mod-List#crafting-tweaks)
-- [Create Copycats](/wiki/Mod-List#create-copycats)
 - [Create Teleporters](/wiki/Mod-List#create-teleporters)
 - [Explorer's Compass](/wiki/Mod-List#explorers-compass)
 - [Forge Config Screens](/wiki/Mod-List#forge-config-screens)

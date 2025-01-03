@@ -1,3 +1,18 @@
+# Alex's Caves
+
+```
+Mod File: alexscaves-2.0.2.jar
+Version : 2.0.2
+Released: 2024-10-26
+```
+
+https://www.curseforge.com/minecraft/mc-mods/alexs-caves
+
+Alex’s Caves is a Forge mod for Minecraft 1.20.1 that adds 6 new cave biomes to the Overworld.
+Unlike most normal biomes, these cave biomes are exceedingly rare - yet they all contain a variety
+of unique blocks, items, mobs and mechanics that makes them considerable subterranean destinations.
+These six biomes are the Magnetic Caves, the Primordial Caves, the Toxic Caves, the Abyssal Chasm,
+the Forlorn Hollows, and the Candy Cavity.
 
 # Alex's Mobs
 
@@ -8,6 +23,14 @@ Released: 2024-09-06
 ```
 
 https://www.curseforge.com/minecraft/mc-mods/alexs-mobs
+
+Alex's Mobs is a Forge mod that adds 89 new mobs to Minecraft. All of these mobs fall into either
+two categories: most of them are real world creatures, like Grizzly Bears, Roadrunners, Orcas, etc;
+but some of them are purely fictional, like the Endergade and Bone Serpent. All of these creatures
+fulfill a necessary purpose, and either have unique drops, mechanics or functions, as there are no
+purely aesthetic creatures. That said, they also help make some environments in the game feel more
+alive. The models, textures, animations and AI are all stylistically compatible with the vanilla
+game's latest additions.
 
 
 # Amendments
@@ -540,6 +563,18 @@ Released: 2024-11-19
 Carry On is a simple mod that improves game interaction by allowing players to pick up, carry, and
 place single block Tile Entities using only their empty hands.
 
+# Chalk
+
+```
+Mod File: chalk-1.20.1-1.6.5.jar
+Version : 1.6.5
+Released: 2024-12-10
+```
+
+https://www.curseforge.com/minecraft/mc-mods/chalk
+
+Chalk allows you to draw marks for easier navigation in caves or structures.
+
 
 # Chipped
 
@@ -936,6 +971,78 @@ next level. With everything from catwalks to cage lamps and shipping containers 
 Create Deco integrates flawlessly with the existing selection of building blocks in Create.
 
 
+# Create Central Kitchen
+
+```
+Mod File: create_central_kitchen-1.20.1-for-create-0.5.1.f-1.3.12.jar
+Version : 1.3.12
+Released: 2024-04-03
+```
+
+https://www.curseforge.com/minecraft/mc-mods/create-central-kitchen
+
+Welcome to Create Central Kitchen, a mod offering more tools and methods to automate food processing
+for other mods in Create.
+
+- Harvester Compat: Harvester is now compatible with Mushroom Colonies (Farmer's Delight), Tea Bush
+  (Farmer's Respite), Coffee (Farmer's Respite), Propelplant (Nether's Delight), Lime Bush
+  (Collector's Reap), Pomegranate Bush (Collector's Reap) and etc.
+- Pie Overhaul: Overhaul vanilla and modded pies in Farmer's Delight style, with placable blocks and
+  slices.
+- Cake Slice Integration: Add cake slices for non Farmer's Delight add-ons.
+- Fluid Integration: Provide fluid for sauces, drinks, ice creams and more!
+- Recipe Integration: Added hundreds of integration recipes in Create style, including Sequenced
+  Assembly Recipes for Sandwiches, Burgers and Pies.
+- Reasonable Automatic Mixing: Shapeless Recipes with certain container items (Glass Bottle, Bowl,
+  Bucket) involved are now excluded from Automatic Mixing.
+- Smarter Upright on Belt: Items with certain containers (Glass Bottle, Bowl, Bucket) are now
+  automatically rendered upright on belt, without needing specifying item tag
+  create:upright_on_belt.
+- Blaze Stove: Give your Blaze a guide and turn it into a master chef! Blaze Stove will provide
+  Mechanical Arm support for kitchenwares including: Cooking Pot (Farmer's Delight), Kettle
+  (Farmer's Respite), Copper Pot (Miner's Delight). Blaze Stove can also boost cooking up to 4x for
+  the kitchenware above!
+- Cutting Board Recipe Automation: Deployer can now perform Cutting Board Recipes (Farmer's Delight)
+  on Belt and Depot.
+- Smarter Basket: Basket (Farmer's Delight) can now directly interact with Belt and Mechanical Arm.
+
+# Create Diesel Generators
+
+```
+Mod File: createdieselgenerators-1.20.1-1.2i.jar
+Version : 1.2i
+Released: 2024-06-05
+```
+
+https://www.curseforge.com/minecraft/mc-mods/create-diesel-generators
+
+A mod that adds Diesel Generators to the create mod.
+
+- Diesel Engine
+- Engine Piston
+- Engine Silencer
+- Plant Oil
+- Biodiesel
+- Modular Diesel Engine
+- Basin Lid
+- Basin Fermenting Recipe Type
+- Ethanol
+- Distillation Tower
+- Chemical Sprayer
+- Pumpjacks
+- Gasoline
+- Diesel
+- Asphalt
+- Crude Oil
+- Canister
+- Chip Wood
+- Wood Chips
+- Kelp Handle
+- Oil Detector
+- Huge Diesel Engines
+- Engine Turbocharger
+- Lighter
+
 # Create Enchantment Industry
 
 ```
@@ -1186,6 +1293,142 @@ Dark Mode Everywhere uses the built in 1.18 Minecraft shaders to transform any G
 Dark Mode. Thanks to the shaders it will work in any GUI in the game, it will also try to modify the
 text color so its not hard to read in dark mode. Please report any visual issues so I can fix it.
 
+# Decorative Blocks
+
+```
+Mod File: decorative_blocks-forge-1.20.1-4.1.3.jar
+Version : 4.1.3
+Released: 2024-02-08
+```
+
+https://www.curseforge.com/minecraft/mc-mods/decorative-blocks
+
+A small mod that adds several new decorative blocks including:
+
+- Bonfire, toss blaze powder into fire (configurable activator item)
+- Thatch, "fluid" from cutting open a hay bale with shears, remove with hoes
+- Wooden Palisades
+- Wooden Beam Blocks, designed by u/ksym_
+- Brazier
+- Chandelier, reverse craft-able with 4 torches
+- Rocky Dirt, reverse craft-able with 4 dirt
+- Stone Pillar
+- Big Chain, climbable
+- Bar Panel, trapdoor
+- Lattice, trapdoor
+- Wooden Seats, right-click to sit
+- Wooden Supports
+- Soul Fire Variants of Bonfire, Brazier and Chandelier(1.16)
+
+# Delightful
+
+```
+Mod File: Delightful-1.20.1-3.6.1.jar
+Version : 3.6.1
+Released: 2024-11-27
+```
+
+https://www.curseforge.com/minecraft/mc-mods/delightful
+
+- Marshmallow on a Stick
+- Roasted Marshmallow on a Stick
+- S'more (recommended with Neapolitan or Create chocolate)
+- Sinigang
+- Cheeseburger
+- Deluxe Cheeseburger
+- Jam Jar
+- Glow Jam Jar (Glowing effect)
+- Nut Butter Bottle Nut Butter Bottle
+- Nut Butter and Jelly Sandwich Nut Butter and Jelly Sandwich
+- Ender Nectar Ender Nectar (single-use Ender Chest access)
+- Cactus Flesh
+- Cactus Steak
+- Field Salad
+- Acorn (nut that drops from Oak Leaves)
+- Rock Candy (for "forge:gems/rose_quartz", recommended with Create or Biomes O' Plenty)
+- Raw Chevon (drops from Goats)
+- Cooked Chevon
+- Raw Venison Chops (for "forge:raw_venison", recommended with Naturalist)
+- Cooked Venison Chops
+- Cantaloupe Slice
+- etc.
+
+# Diagonal Fences
+
+```
+Mod File: DiagonalFences-v8.1.5-1.20.1-Forge.jar
+Version : 8.1.5
+Released: 2024-11-18
+```
+
+https://www.curseforge.com/minecraft/mc-mods/diagonal-fences
+
+Diagonal Fences makes all kinds of fences able to connect diagonally. Works just like you would
+expect it to, so not much more to say really.
+
+# Diagonal Walls
+
+```
+Mod File: DiagonalWalls-v8.0.4-1.20.1-Forge.jar
+Version : 8.0.4
+Released: 2024-11-18
+```
+
+https://www.curseforge.com/minecraft/mc-mods/diagonal-walls
+
+Diagonal Walls is the final addition to the diagonal blocks mod series: At last not just fences and
+glass panes, but also walls are able to connect when placed diagonally.
+
+
+# Diagonal Windows
+
+```
+Mod File: DiagonalWindows-v8.1.5-1.20.1-Forge.jar
+Version : 8.1.5
+Released: 2024-11-18
+```
+
+https://www.curseforge.com/minecraft/mc-mods/diagonal-windows
+
+Diagonal Windows is a simple mod: Now all types of glass panes and iron bars are able to connect
+diagonally.
+
+# Domestication Innovation
+
+```
+Mod File: domesticationinnovation-1.7.1-1.20.1.jar
+Version : 1.7.1
+Released: 2023-11-29
+```
+
+https://www.curseforge.com/minecraft/mc-mods/domestication-innovation
+
+Domestication Innovation was created with one goal in mind: Making tamable mobs in Minecraft not
+only useful and engaging, but to promote the taming of mobs as a playstyle by giving massive
+improvements to how tame mobs behave and interact with the world. Not only have we expanded the
+amount of mobs in vanilla Minecraft that can be tamed, but we have also fixed several problems with
+these mobs, added new items and blocks to improve the tamed mob experience, and have introduced a
+new Pet Enchanting system. Asides from the new command system, most of these changes should be
+reflected in both mobs from vanilla and new tamed mobs introduced in other mods, like Alex's Mobs.
+
+# Dungeons and Taverns
+
+```
+Mod File: dungeons-and-taverns-3.0.3.f[Forge].jar
+Version : 3.0.3f
+Relased: 2024-03-23
+```
+
+https://www.curseforge.com/minecraft/mc-mods/dungeon-and-taverns
+
+This datapacks ported as mod adds vanilla like structures that are supposed to blend in with the
+rest of the game and feel like they belong there. Going from environmental additions like fire watch
+towers and taverns to dungeons like Badlands Miner Outpost and Illager hideout. But it also
+overhauls some of the vanilla structures by changing their loot and how they generate.
+
+Please note that this is a datapack Ported as a Mod and therefore doesn't add new blocks, items or
+mobs.
+
 # Elytra Slot
 
 ```
@@ -1351,6 +1594,22 @@ https://www.curseforge.com/minecraft/mc-mods/ferritecore
 
 This mod reduces the memory usage of Minecraft in a few different ways.
 
+# First Person Model
+
+```
+Mod File: firstperson-forge-2.4.8-mc1.20.1.jar
+Version : 2.4.8
+Released: 2024-12-21
+```
+
+https://www.curseforge.com/minecraft/mc-mods/first-person-model
+
+Enables the third-person Model in first-person, so you can experience Minecraft from Steve's real
+perspective. This mod doesn't change any animations, so you also get to see Mojangs "questionable"
+animation decisions(looking at you, shield + bow). However this mod adds so few and simple mixin
+hooks into the game, it should work with other mods that come out(MoBends, a real eating/crawling
+animation, custom 3d armor, etc).
+
 
 # Fix GPU Memory Leak
 
@@ -1404,6 +1663,19 @@ https://www.curseforge.com/minecraft/mc-mods/config-menus-forge
 
 Config Menus for Forge allows for editing config files for all mods directly in-game without having
 to ever touch a single file again.
+
+
+# FXNT BitsNBobs
+
+```
+Mod File: bitsnbobs-0.29-1.20.1.jar
+Version : 0.29
+Released: 2024-04-04
+```
+
+https://www.curseforge.com/minecraft/mc-mods/fxnt-bitsnbobs
+
+Foxynotail's bits and bobs that add some small quality-of-life recipes.
 
 
 # Framed Blocks
@@ -1777,6 +2049,28 @@ Released: 2023-10-23
 Adds water logistics: Tugs and Barges!
 
 See the homepage for usage instructions.
+
+
+# Lootr
+
+```
+Mod File: lootr-forge-1.20-0.7.35.90.jar
+Version : 0.7.35.90
+Released: 2024-12-09
+```
+
+https://www.curseforge.com/minecraft/mc-mods/lootr
+
+Each container that has a loot table (supporting chests, trapped chests, barrels, shulkers and
+minecarts) creates a unique inventory for each player who opens it! These containers also have a
+distinct appearance, and their colour changes from gold to blue if a player has already opened the
+container.
+
+There's no longer a race to be the first to discover structures, and you will never open a loot
+chest and find someone's left-over trash. Most importantly, it encourages players to explore
+existing structures, rather than generating new chunks, thus reducing world size!
+
+What versions is it available for?
 
 
 # MOA DECOR ART
@@ -2406,6 +2700,25 @@ Released: 2024-12-30
 https://www.curseforge.com/minecraft/mc-mods/sophisticated-core
 
 
+# Sophisticated Storage
+
+```
+Mod File: sophisticatedstorage-1.20.1-1.0.6.999.jar
+Version : 1.0.6.999
+Released: 2025-01-02
+```
+
+https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage
+
+Sophisticated Storage introduces multiple tiers of Barrels, Chests, and Shulker Boxes, offering
+extensive customization and functionality. Barrels and chests are available in all vanilla wood
+variants. Storage blocks can also be personalized by applying two colors, and barrels can be further
+customized by using materials from other blocks to change their appearance. Additionally, a wide
+range of upgrades is available to enhance and expand their functionality. The mod also includes
+Limited Barrels, designed for efficient mass storage. These barrels offer 1 to 4 slots for items,
+with increased stack size limits that grow even larger as the barrel's tier is upgraded.
+
+
 # Sound Physics Remastered
 
 ```
@@ -2461,6 +2774,40 @@ Released: 2024-04-21
 - https://www.curseforge.com/minecraft/mc-mods/structure-gel-api
 
 An API mod to improve the developer side of structure generation.
+
+# Subtle Effects
+
+```
+Mod File: SubtleEffects-forge-1.20.1-1.8.0.jar
+Version : 1.8.0
+Released: 2024-12-30`
+```
+
+https://www.curseforge.com/minecraft/mc-mods/subtle-effects
+
+Adding many new subtle details through particles and a few sounds. All of which can be toggled and
+some can be further customized. The mod also comes with built-in particle culling and a particle
+render distance. This mod was designed to be mainly client-sided (Unless you're using Forge 1.20.1),
+but there are a few features that require server access to work.
+
+
+- Particle culling
+- Particle render distance
+- Fire-related blocks (fire, campfires, candles, torches, etc) have sparks
+- Villagers and players snore and have Z particles
+- Slimes leave a trail of slime
+- Glowstone and redstone blocks emit dust particles
+- Allay and Vexes emit magic
+- Shearing a sheep drops fluff
+- Burning entities have sparks, smoke, and flames
+- Vanilla smoke has been replaced with updated textures similar to campfire smoke
+- Players with 3 hearts or less have a heartbeat
+- Players with 3 hunger or less have stomach growling
+- Wearing a mob head will apply the spectator shader for that mob (currently only for the creeper
+  head and Enderman head from Supplemenaries)
+- Players and a few mobs have running dust clouds
+- Mobs have dust clouds when they hit the ground
+- And much more...
 
 
 # SuperMartijn642's Config Library
