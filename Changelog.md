@@ -2,7 +2,7 @@
 
 This version of the modpack adds some new mods to extend Refined Storage:
 
-- [Refined Storage Additions](Mod-List#refined-storage-additions)
+- [Refined Storage Addons](Mod-List#refined-storage-addons)
 - [ExtraStorage](Mod-List#extrastorage)
 - [Extra Disks](Mod-List#extra-disks)
 - [Cable Tiers](Mod-List#cable-tiers)
