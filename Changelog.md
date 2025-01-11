@@ -1,4 +1,16 @@
-## 2025-01-03 (Current Version)
+## 2025-01-11 (Current Version)
+
+This version of the modpack adds some new mods related to Refined Storage:
+
+- [Refined Storage Additions](/wiki/Mod-List#refined-storage-additions)
+- [ExtraStorage](/wiki/Mod-List#extrastorage)
+- [Extra Disks](/wiki/Mod-List#extra-disks)
+- [Cable Tiers](/wiki/Mod-List#cable-tiers)
+- [RSInfinityBooster](/wiki/Mod-List#rsinfinitybooster)
+- [Refined Polymorphism](/wiki/Mod-List#refined-polymorphism)
+- [Reborn Storage](/wiki/Mod-List#reborn-storage)
+
+## 2025-01-03
 
 This version of the modpack adds some new mods:
 
