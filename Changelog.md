@@ -2,13 +2,13 @@
 
 This version of the modpack adds some new mods to extend Refined Storage:
 
-- [Refined Storage Additions](/wiki/Mod-List#refined-storage-additions)
-- [ExtraStorage](/wiki/Mod-List#extrastorage)
-- [Extra Disks](/wiki/Mod-List#extra-disks)
-- [Cable Tiers](/wiki/Mod-List#cable-tiers)
-- [RSInfinityBooster](/wiki/Mod-List#rsinfinitybooster)
-- [Refined Polymorphism](/wiki/Mod-List#refined-polymorphism)
-- [Reborn Storage](/wiki/Mod-List#reborn-storage)
+- [Refined Storage Additions](Mod-List#refined-storage-additions)
+- [ExtraStorage](Mod-List#extrastorage)
+- [Extra Disks](Mod-List#extra-disks)
+- [Cable Tiers](Mod-List#cable-tiers)
+- [RSInfinityBooster](Mod-List#rsinfinitybooster)
+- [Refined Polymorphism](Mod-List#refined-polymorphism)
+- [Reborn Storage](Mod-List#reborn-storage)
 
 This also removes [Sophisticated Storage](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage)
 which was causing the server to fail to load.
@@ -17,22 +17,22 @@ which was causing the server to fail to load.
 
 This version of the modpack adds some new mods:
 
-- [Alex's Caves](/wiki/Mod-List#alexs-caves)
-- [Chalk](/wiki/Mod-List#chalk)
-- [Create Central Kitchen](/wiki/Mod-List#create-central-kitchen)
-- [Create Diesel Generators](/wiki/Mod-List#create-diesel-generators)
-- [Decorative Blocks](/wiki/Mod-List#decorative-blocks)
-- [Delightful](/wiki/Mod-List#delightful)
-- [Diagonal Fences](/wiki/Mod-List#diagonal-fences)
-- [Diagonal Walls](/wiki/Mod-List#diagonal-walls)
-- [Diagonal Windows](/wiki/Mod-List#diagonal-windows)
-- [Domestication Innovcation](/wiki/Mod-List#domestication-innovation)
-- [Dungeons and Taverns](/wiki/Mod-List#dungeons-and-taverns)
-- [First Person Model](/wiki/Mod-List#first-person-model)
-- [FXNT BitsNBobs](/wiki/Mod-List#fxnt-bitsnbobs)
-- [Lootr](/wiki/Mod-List#lootr)
-- [Sophisticated Storage](/wiki/Mod-List#sophisticated-storage)
-- [Subtle Effects](/wiki/Mod-List#subtle-effects)
+- [Alex's Caves](Mod-List#alexs-caves)
+- [Chalk](Mod-List#chalk)
+- [Create Central Kitchen](Mod-List#create-central-kitchen)
+- [Create Diesel Generators](Mod-List#create-diesel-generators)
+- [Decorative Blocks](Mod-List#decorative-blocks)
+- [Delightful](Mod-List#delightful)
+- [Diagonal Fences](Mod-List#diagonal-fences)
+- [Diagonal Walls](Mod-List#diagonal-walls)
+- [Diagonal Windows](Mod-List#diagonal-windows)
+- [Domestication Innovcation](Mod-List#domestication-innovation)
+- [Dungeons and Taverns](Mod-List#dungeons-and-taverns)
+- [First Person Model](Mod-List#first-person-model)
+- [FXNT BitsNBobs](Mod-List#fxnt-bitsnbobs)
+- [Lootr](Mod-List#lootr)
+- [Sophisticated Storage](Mod-List#sophisticated-storage)
+- [Subtle Effects](Mod-List#subtle-effects)
 
 ## 2024-12-31
 
@@ -45,109 +45,109 @@ In addition, the following mods have been updated:
 
 | Mod                                                                     | Old Version  | New Version | Updated    |
 |-------------------------------------------------------------------------|--------------|-------------|------------|
-| [Alex's Mobs](/wiki/Mod-List#alexs-mobs)                                | 1.22.7       | 1.22.9      | 2024-09-06 |
-| [Amendments](/wiki/Mod-List#amendments)                                 | 1.1.5        | 1.2.14      | 2024-12-28 |
-| [Apotheosis](/wiki/Mod-List#apotheosis)                                 | 7.2.2        | 7.4.3       | 2024-09-24 |
-| [Apothic Attributes](/wiki/Mod-List#apothic-attributes)                 | 1.2.1        | 1.3.7       | 2024-08-16 |
-| [Aquaculture 2](/wiki/Mod-List#aquaculture-2)                           | 2.5.1        | 2.5.3       | 2024-11-19 |
-| [Architectury API](/wiki/Mod-List#architectury)                         | 9.1.13       | 9.2.14      | 2024-02-26 |
-| [Ars Creo](/wiki/Mod-List#ars-creo)                                     | 4.0.1        | 4.1.0       | 2024-03-10 |
-| [Ars Elemental](/wiki/Mod-List#ars-elemental)                           | 0.6.4.1      | 0.6.7.7     | 2024-11-14 |
-| [Ars Nouveau](/wiki/Mod-List#ars-nouveau)                               | 4.9.0        | 4.12.6      | 2024-11-11 |
-| [Artifacts](/wiki/Mod-List#artifacts)                                   | 9.2.2        | 9.5.13      | 2024-09-04 |
-| [Athena](/wiki/Mod-List#athena)                                         | 3.1.1        | 3.1.2       | 2024-03-12 |
-| [Balm](/wiki/Mod-List#balm)                                             | 7.2.1        | 7.3.10      | 2024-12-17 |
-| [Better FPS](/wiki/Mod-List#better-fps)                                 | 4.2          | 6.0         | 2024-09-14 |
-| [Biomes O' Plenty](/wiki/Mod-List#biomes-o-plenty)                      | 18.0.0.598   | 19.0.0.94   | 2024-12-28 |
-| [Bookshelf](/wiki/Mod-List#bookshelf)                                   | 20.1.9       | 20.2.13     | 2024-06-13 |
-| [BotanyPots](/wiki/Mod-List#botanypots)                                 | 13.0.22      | 13.0.40     | 2024-12-18 |
-| [BotanyTrees](/wiki/Mod-List#botanytrees)                               | 9.0.9        | 9.0.18      | 2024-12-18 |
-| [Bountiful](/wiki/Mod-List#bountiful)                                   | 6.0.3        | 6.0.4       | 2024-11-25 |
-| [CC Tweaked](/wiki/Mod-List#cc-tweaked)                                 | 1.109.5      | 1.114.2     | 2024-11-23 |
-| [Caelus API](/wiki/Mod-List#caelus-api)                                 | 3.1.0        | 3.2.0       | 2024-04-22 |
-| [Cardiac](/wiki/Mod-List#cardiac)                                       | 0.5          | 0.5.3.2     | 2024-09-20 |
-| [Chipped](/wiki/Mod-List#chipped)                                       | 3.0.4        | 3.0.7       | 2024-10-15 |
-| [Citadel](/wiki/Mod-List#citadel)                                       | 2.5.3        | 2.6.1       | 2024-12-18 |
-| [Cloth Config API](/wiki/Mod-List#cloth-config-api)                     | 11.1.118     | 11.1.136    | 2024-11-26 |
-| [Clumps](/wiki/Mod-List#clumps)                                         | 12.0.0.3     | 12.0.0.4    | 2024-04-21 |
-| [Collective](/wiki/Mod-List#collective)                                 | 7.30         | 7.87        | 2024-10-23 |
-| [Comforts](/wiki/Mod-List#comforts)                                     | 6.3.5        | 6.4.0       | 2024-07-05 |
-| [Connectivity](/wiki/Mod-List#connectivity)                             | 4.9          | 6.3         | 2024-12-26 |
-| [Crafting Stick](/wiki/Mod-List#crafting-on-a-stick)                    | 1.1.4        | 1.1.5       | 2024-06-14 |
-| [Create Crafts & Additions](/wiki/Mod-List#create-crafts-&-additions)   | 1.2.2        | 1.2.4e      | 2024-08-24 |
-| [Create Deco](/wiki/Mod-List#create-deco)                               | 2.0.1        | 2.0.2       | 2024-04-26 |
-| [Create Enchantment](/wiki/Mod-List#create-enchantment-industry)        | 1.2.7.h      | 1.2.9.d     | 2024-05-10 |
-| [Create Slice and Dice](/wiki/Mod-List#create-slice-and-dice)           | 3.2.0        | 3.3.0       | 2024-09-19 |
-| [Create Steam and Rails](/wiki/Mod-List#create-steam-and-rails)         | 1.5.2        | 1.6.7       | 2024-10-23 |
-| [Create Stuff and Additions](/wiki/Mod-List#create-stuff-and-additions) | 2.0.4a       | 2.0.5       | 2024-10-26 |
-| [Create](/wiki/Mod-List#create)                                         | 0.5.1.f      | 0.5.1.j     | 2024-10-23 |
-| [Creeper Overhaul](/wiki/Mod-List#creeper-overhaul)                     | 3.0.1        | 3.0.2       | 2024-02-21 |
-| [Cupboard](/wiki/Mod-List#cupboard)                                     | 2.3          | 2.7         | 2024-06-24 |
-| [Curios](/wiki/Mod-List#curios)                                         | 5.7.0        | 5.11.0      | 2024-10-25 |
-| [Dark Mode Everywhere](/wiki/Mod-List#dark-mode-everywhere)             | 1.2.2        | 1.2.3       | 2024-11-20 |
-| [Elytra Slot](/wiki/Mod-List#elytra-slot)                               | 6.3.0        | 6.4.4       | 2024-10-03 |
-| [Embeddium](/wiki/Mod-List#embeddium)                                   | 0.3.4        | 0.3.31      | 2024-09-01 |
-| [Enchantment Descriptions](/wiki/Mod-List#enchantment-descriptions)     | 17.0.13      | 17.1.19     | 2024-10-28 |
-| [Entity Culling](/wiki/Mod-List#entity-culling)                         | 1.6.2        | 1.7.2       | 2024-12-06 |
-| [Farmer's Delight](/wiki/Mod-List#farmers-delight)                      | 1.2.4        | 1.2.6       | 2024-12-04 |
-| [Fast Leaf Decay](/wiki/Mod-List#fast-leaf-decay)                       | 31           | 32          | 2024-05-27 |
-| [Food Effect Tooltips](/wiki/Mod-List#food-effect-tooltips)             | 1.0.1        | 1.3.0       | 2024-06-09 |
-| [Framed Blocks](/wiki/Mod-List#framed-blocks)                           | 9.1.6        | 9.3.1       | 2024-08-14 |
-| [Fusion](/wiki/Mod-List#fusion)                                         | 1.1.0c       | 1.1.1       | 2024-02-22 |
-| [Gateways to Eternity](/wiki/Mod-List#gateway-to-eternity)              | 4.2.3        | 4.2.6       | 2024-09-08 |
-| [GeckoLib](/wiki/Mod-List#geckolib)                                     | 4.4.2        | 4.7         | 2024-12-27 |
-| [Guard Villagers](/wiki/Mod-List#guard-villagers)                       | 1.6.3        | 1.6.9       | 2024-12-24 |
-| [ImmediatelyFast](/wiki/Mod-List#immediatelyfast)                       | 1.2.10       | 1.3.3       | 2024-12-03 |
-| [Industrial Foregoing](/wiki/Mod-List#industrial-foregoing)             | 3.5.15       | 3.5.19      | 2024-06-25 |
-| [Jade Addons](/wiki/Mod-List#jade-addons)                               | 5.2.2        | 5.3.1       | 2024-09-04 |
-| [Jade](/wiki/Mod-List#jade)                                             | 11.7.1       | 11.11.1     | 2024-08-28 |
-| [Just Enough Items](/wiki/Mod-List#just-enough-items)                   | 15.3.0.1     | 15.20.0.105 | 2024-10-26 |
-| [Kotlin for Forge](/wiki/Mod-List#kotlin-for-forge)                     | 4.10.0       | 4.11.0      | 2024-06-06 |
-| [Leaky Fark Leak Detection](/wiki/Mod-List#leaky-farm-leak-detection)   | 1.7          | 2.1         | 2024-05-13 |
-| [Let Me Despawn](/wiki/Mod-List#let-me-despawn)                         | 1.2.0        | 1.4.4       | 2024-10-11 |
-| [Little Logistics](/wiki/Mod-List#little-logistics)                     | 1.20.1.1     | 1.20.1.2    | 2023-10-23 |
-| [Macaw's Bridges](/wiki/Mod-List#macaws-bridges)                        | 2.1.1        | 3.0.0       | 2024-04-06 |
-| [Macaw's Doors](/wiki/Mod-List#macaws-doors)                            | 1.1.0        | 1.1.1       | 2024-06-17 |
-| [Macaw's Fences and Walls](/wiki/Mod-List#macaws-fences-and-walls)      | 1.1.1        | 1.1.2       | 2024-06-18 |
-| [Macaw's Furniture](/wiki/Mod-List#macaws-furniture)                    | 3.2.2        | 3.3.0       | 2024-08-02 |
-| [Macaw's Lights and Lamps](/wiki/Mod-List#macaws-lights-and-lamps)      | 1.0.6        | 1.1.0       | 2024-06-20 |
-| [Macaw's Paths and Pavings](/wiki/Mod-List#macaws-paths-and-pavings)    | 1.0.4        | 1.0.5       | 2024-05-13 |
-| [Macaw's Roofs](/wiki/Mod-List#macaws-roofs)                            | 2.3.0        | 2.3.1       | 2024-07-22 |
-| [Macaw's Windows](/wiki/Mod-List#macaws-windows)                        | 2.2.1        | 2.3.0       | 2024-08-02 |
-| [Mekanism](/wiki/Mod-List#mekanism)                                     | 10.4.5.19    | 10.4.13.69  | 2024-12-24 |
-| [Mekanism Additions](/wiki/Mod-List#mekanism-additions)                 | 10.4.5.19    | 10.4.13.69  | 2024-12-24 |
-| [Mekanism Generators](/wiki/Mod-List#mekanism-generators)               | 10.4.5.19    | 10.4.13.69  | 2024-12-24 |
-| [Mekanism Tools](/wiki/Mod-List#mekanism-tools)                         | 10.4.5.19    | 10.4.13.69  | 2024-12-24 |
-| [Metal Barrels](/wiki/Mod-List#metal-barrels)                           | 1            | 3           | 2024-06-18 |
-| [Modern Fix](/wiki/Mod-List#modern-fix)                                 | 5.13.0       | 5.20.0      | 2024-12-26 |
-| [Mouse Tweaks](/wiki/Mod-List#mouse-tweaks)                             | 2.25         | 2.25.1      | 2024-05-12 |
-| [Nerunia](/wiki/Mod-List#nerunia)                                       | 1.3.0        | 2.1.2       | 2024-08-26 |
-| [Oculus](/wiki/Mod-List#oculus)                                         | 1.6.15       | 1.8.0       | 2024-12-24 |
-| [Placebo](/wiki/Mod-List#placebo)                                       | 8.6.0        | 8.6.2       | 2024-06-10 |
-| [Polymorph](/wiki/Mod-List#polymorph)                                   | 0.49.2       | 0.49.8      | 2024-12-16 |
-| [Puzzles Lib](/wiki/Mod-List#puzzles-lib)                               | 8.1.17       | 8.1.25      | 2024-11-15 |
-| [Quark](/wiki/Mod-List#quark)                                           | 4.0-436      | 4.0-460     | 2024-08-04 |
-| [Rechiseled](/wiki/Mod-List#rechiseled)                                 | 1.1.5c       | 1.1.6       | 2024-04-24 |
-| [Recipe Essentials](/wiki/Mod-List#recipe-essentials)                   | 3.2          | 3.6         | 2024-07-30 |
-| [Resourceful Lib](/wiki/Mod-List#resourceful-lib)                       | 2.1.23       | 2.1.29      | 2024-08-24 |
-| [Searchables](/wiki/Mod-List#searchables)                               | 1.0.2        | 1.0.3       | 2024-04-23 |
-| [Selene](/wiki/Mod-List#selene)                                         | 2.10.10      | 2.13.45     | 2024-12-29 |
-| [Smooth Chunk Save](/wiki/Mod-List#smooth-chunk-save)                   | 3.5          | 3.8         | 2024-11-28 |
-| [Sophisticated Backbacks](/wiki/Mod-List#sophisticated-backpacks)       | 3.20.1.1012  | 3.21.1.1161 | 2024-12-30 |
-| [Sophisticated Core](/wiki/Mod-List#sophisticated-core)                 | 0.6.3.553    | 1.0.4.820   | 2024-12-30 |
-| [Sound Physics Remastered](/wiki/Mod-List#sound-physics-remastered)     | 1.1.2        | 1.4.8       | 2024-12-14 |
-| [Storage Drawers](/wiki/Mod-List#storage-drawers)                       | 12.0.2       | 12.9.13     | 2024-12-11 |
-| [Straw Statues](/wiki/Mod-List#straw-statues)                           | 8.0.2        | 8.0.3       | 2024-03-24 |
-| [Structure Gel API](/wiki/Mod-List#structure-gel-api)                   | 2.16.0       | 2.16.2      | 2024-04.21 |
-| [Supermartijn642's Core Lib](/wiki/Mod-List#supermartijn642's-core-lib) | 1.1.16       | 1.1.18      | 2024-12-29 |
-| [Supplementaries](/wiki/Mod-List#supplementaries)                       | 2.8.6        | 3.1.11      | 2024-11-29 |
-| [TerraBlender](/wiki/Mod-List#terrablender)                             | 3.0.1.4      | 3.0.1.7     | 2024-05-28 |
-| [Titanium](/wiki/Mod-List#titanium)                                     | 3.8.27       | 3.8.32      | 2024-07-24 |
-| [Villager Names](/wiki/Mod-List#villager-names)                         | 7.3          | 8.1         | 2024-07-27 |
-| [Waystones](/wiki/Mod-List#waystones)                                   | 14.1.3       | 14.1.6      | 2024-10-24 |
-| [Xaero's Minimap](/wiki/Mod-List#xaeros-minimap)                        | 23.9.7       | 24.7.1      | 2024-12-22 |
-| [Xaero's World Map](/wiki/Mod-List#xaeros-world-map)                    | 1.37.8       | 1.39.2      | 2024-12-13 |
-| [Zeta](/wiki/Mod-List#zeta)                                             | 1.0-13       | 1.0-24      | 2024-08-05 |
+| [Alex's Mobs](Mod-List#alexs-mobs)                                | 1.22.7       | 1.22.9      | 2024-09-06 |
+| [Amendments](Mod-List#amendments)                                 | 1.1.5        | 1.2.14      | 2024-12-28 |
+| [Apotheosis](Mod-List#apotheosis)                                 | 7.2.2        | 7.4.3       | 2024-09-24 |
+| [Apothic Attributes](Mod-List#apothic-attributes)                 | 1.2.1        | 1.3.7       | 2024-08-16 |
+| [Aquaculture 2](Mod-List#aquaculture-2)                           | 2.5.1        | 2.5.3       | 2024-11-19 |
+| [Architectury API](Mod-List#architectury)                         | 9.1.13       | 9.2.14      | 2024-02-26 |
+| [Ars Creo](Mod-List#ars-creo)                                     | 4.0.1        | 4.1.0       | 2024-03-10 |
+| [Ars Elemental](Mod-List#ars-elemental)                           | 0.6.4.1      | 0.6.7.7     | 2024-11-14 |
+| [Ars Nouveau](Mod-List#ars-nouveau)                               | 4.9.0        | 4.12.6      | 2024-11-11 |
+| [Artifacts](Mod-List#artifacts)                                   | 9.2.2        | 9.5.13      | 2024-09-04 |
+| [Athena](Mod-List#athena)                                         | 3.1.1        | 3.1.2       | 2024-03-12 |
+| [Balm](Mod-List#balm)                                             | 7.2.1        | 7.3.10      | 2024-12-17 |
+| [Better FPS](Mod-List#better-fps)                                 | 4.2          | 6.0         | 2024-09-14 |
+| [Biomes O' Plenty](Mod-List#biomes-o-plenty)                      | 18.0.0.598   | 19.0.0.94   | 2024-12-28 |
+| [Bookshelf](Mod-List#bookshelf)                                   | 20.1.9       | 20.2.13     | 2024-06-13 |
+| [BotanyPots](Mod-List#botanypots)                                 | 13.0.22      | 13.0.40     | 2024-12-18 |
+| [BotanyTrees](Mod-List#botanytrees)                               | 9.0.9        | 9.0.18      | 2024-12-18 |
+| [Bountiful](Mod-List#bountiful)                                   | 6.0.3        | 6.0.4       | 2024-11-25 |
+| [CC Tweaked](Mod-List#cc-tweaked)                                 | 1.109.5      | 1.114.2     | 2024-11-23 |
+| [Caelus API](Mod-List#caelus-api)                                 | 3.1.0        | 3.2.0       | 2024-04-22 |
+| [Cardiac](Mod-List#cardiac)                                       | 0.5          | 0.5.3.2     | 2024-09-20 |
+| [Chipped](Mod-List#chipped)                                       | 3.0.4        | 3.0.7       | 2024-10-15 |
+| [Citadel](Mod-List#citadel)                                       | 2.5.3        | 2.6.1       | 2024-12-18 |
+| [Cloth Config API](Mod-List#cloth-config-api)                     | 11.1.118     | 11.1.136    | 2024-11-26 |
+| [Clumps](Mod-List#clumps)                                         | 12.0.0.3     | 12.0.0.4    | 2024-04-21 |
+| [Collective](Mod-List#collective)                                 | 7.30         | 7.87        | 2024-10-23 |
+| [Comforts](Mod-List#comforts)                                     | 6.3.5        | 6.4.0       | 2024-07-05 |
+| [Connectivity](Mod-List#connectivity)                             | 4.9          | 6.3         | 2024-12-26 |
+| [Crafting Stick](Mod-List#crafting-on-a-stick)                    | 1.1.4        | 1.1.5       | 2024-06-14 |
+| [Create Crafts & Additions](Mod-List#create-crafts-&-additions)   | 1.2.2        | 1.2.4e      | 2024-08-24 |
+| [Create Deco](Mod-List#create-deco)                               | 2.0.1        | 2.0.2       | 2024-04-26 |
+| [Create Enchantment](Mod-List#create-enchantment-industry)        | 1.2.7.h      | 1.2.9.d     | 2024-05-10 |
+| [Create Slice and Dice](Mod-List#create-slice-and-dice)           | 3.2.0        | 3.3.0       | 2024-09-19 |
+| [Create Steam and Rails](Mod-List#create-steam-and-rails)         | 1.5.2        | 1.6.7       | 2024-10-23 |
+| [Create Stuff and Additions](Mod-List#create-stuff-and-additions) | 2.0.4a       | 2.0.5       | 2024-10-26 |
+| [Create](Mod-List#create)                                         | 0.5.1.f      | 0.5.1.j     | 2024-10-23 |
+| [Creeper Overhaul](Mod-List#creeper-overhaul)                     | 3.0.1        | 3.0.2       | 2024-02-21 |
+| [Cupboard](Mod-List#cupboard)                                     | 2.3          | 2.7         | 2024-06-24 |
+| [Curios](Mod-List#curios)                                         | 5.7.0        | 5.11.0      | 2024-10-25 |
+| [Dark Mode Everywhere](Mod-List#dark-mode-everywhere)             | 1.2.2        | 1.2.3       | 2024-11-20 |
+| [Elytra Slot](Mod-List#elytra-slot)                               | 6.3.0        | 6.4.4       | 2024-10-03 |
+| [Embeddium](Mod-List#embeddium)                                   | 0.3.4        | 0.3.31      | 2024-09-01 |
+| [Enchantment Descriptions](Mod-List#enchantment-descriptions)     | 17.0.13      | 17.1.19     | 2024-10-28 |
+| [Entity Culling](Mod-List#entity-culling)                         | 1.6.2        | 1.7.2       | 2024-12-06 |
+| [Farmer's Delight](Mod-List#farmers-delight)                      | 1.2.4        | 1.2.6       | 2024-12-04 |
+| [Fast Leaf Decay](Mod-List#fast-leaf-decay)                       | 31           | 32          | 2024-05-27 |
+| [Food Effect Tooltips](Mod-List#food-effect-tooltips)             | 1.0.1        | 1.3.0       | 2024-06-09 |
+| [Framed Blocks](Mod-List#framed-blocks)                           | 9.1.6        | 9.3.1       | 2024-08-14 |
+| [Fusion](Mod-List#fusion)                                         | 1.1.0c       | 1.1.1       | 2024-02-22 |
+| [Gateways to Eternity](Mod-List#gateway-to-eternity)              | 4.2.3        | 4.2.6       | 2024-09-08 |
+| [GeckoLib](Mod-List#geckolib)                                     | 4.4.2        | 4.7         | 2024-12-27 |
+| [Guard Villagers](Mod-List#guard-villagers)                       | 1.6.3        | 1.6.9       | 2024-12-24 |
+| [ImmediatelyFast](Mod-List#immediatelyfast)                       | 1.2.10       | 1.3.3       | 2024-12-03 |
+| [Industrial Foregoing](Mod-List#industrial-foregoing)             | 3.5.15       | 3.5.19      | 2024-06-25 |
+| [Jade Addons](Mod-List#jade-addons)                               | 5.2.2        | 5.3.1       | 2024-09-04 |
+| [Jade](Mod-List#jade)                                             | 11.7.1       | 11.11.1     | 2024-08-28 |
+| [Just Enough Items](Mod-List#just-enough-items)                   | 15.3.0.1     | 15.20.0.105 | 2024-10-26 |
+| [Kotlin for Forge](Mod-List#kotlin-for-forge)                     | 4.10.0       | 4.11.0      | 2024-06-06 |
+| [Leaky Fark Leak Detection](Mod-List#leaky-farm-leak-detection)   | 1.7          | 2.1         | 2024-05-13 |
+| [Let Me Despawn](Mod-List#let-me-despawn)                         | 1.2.0        | 1.4.4       | 2024-10-11 |
+| [Little Logistics](Mod-List#little-logistics)                     | 1.20.1.1     | 1.20.1.2    | 2023-10-23 |
+| [Macaw's Bridges](Mod-List#macaws-bridges)                        | 2.1.1        | 3.0.0       | 2024-04-06 |
+| [Macaw's Doors](Mod-List#macaws-doors)                            | 1.1.0        | 1.1.1       | 2024-06-17 |
+| [Macaw's Fences and Walls](Mod-List#macaws-fences-and-walls)      | 1.1.1        | 1.1.2       | 2024-06-18 |
+| [Macaw's Furniture](Mod-List#macaws-furniture)                    | 3.2.2        | 3.3.0       | 2024-08-02 |
+| [Macaw's Lights and Lamps](Mod-List#macaws-lights-and-lamps)      | 1.0.6        | 1.1.0       | 2024-06-20 |
+| [Macaw's Paths and Pavings](Mod-List#macaws-paths-and-pavings)    | 1.0.4        | 1.0.5       | 2024-05-13 |
+| [Macaw's Roofs](Mod-List#macaws-roofs)                            | 2.3.0        | 2.3.1       | 2024-07-22 |
+| [Macaw's Windows](Mod-List#macaws-windows)                        | 2.2.1        | 2.3.0       | 2024-08-02 |
+| [Mekanism](Mod-List#mekanism)                                     | 10.4.5.19    | 10.4.13.69  | 2024-12-24 |
+| [Mekanism Additions](Mod-List#mekanism-additions)                 | 10.4.5.19    | 10.4.13.69  | 2024-12-24 |
+| [Mekanism Generators](Mod-List#mekanism-generators)               | 10.4.5.19    | 10.4.13.69  | 2024-12-24 |
+| [Mekanism Tools](Mod-List#mekanism-tools)                         | 10.4.5.19    | 10.4.13.69  | 2024-12-24 |
+| [Metal Barrels](Mod-List#metal-barrels)                           | 1            | 3           | 2024-06-18 |
+| [Modern Fix](Mod-List#modern-fix)                                 | 5.13.0       | 5.20.0      | 2024-12-26 |
+| [Mouse Tweaks](Mod-List#mouse-tweaks)                             | 2.25         | 2.25.1      | 2024-05-12 |
+| [Nerunia](Mod-List#nerunia)                                       | 1.3.0        | 2.1.2       | 2024-08-26 |
+| [Oculus](Mod-List#oculus)                                         | 1.6.15       | 1.8.0       | 2024-12-24 |
+| [Placebo](Mod-List#placebo)                                       | 8.6.0        | 8.6.2       | 2024-06-10 |
+| [Polymorph](Mod-List#polymorph)                                   | 0.49.2       | 0.49.8      | 2024-12-16 |
+| [Puzzles Lib](Mod-List#puzzles-lib)                               | 8.1.17       | 8.1.25      | 2024-11-15 |
+| [Quark](Mod-List#quark)                                           | 4.0-436      | 4.0-460     | 2024-08-04 |
+| [Rechiseled](Mod-List#rechiseled)                                 | 1.1.5c       | 1.1.6       | 2024-04-24 |
+| [Recipe Essentials](Mod-List#recipe-essentials)                   | 3.2          | 3.6         | 2024-07-30 |
+| [Resourceful Lib](Mod-List#resourceful-lib)                       | 2.1.23       | 2.1.29      | 2024-08-24 |
+| [Searchables](Mod-List#searchables)                               | 1.0.2        | 1.0.3       | 2024-04-23 |
+| [Selene](Mod-List#selene)                                         | 2.10.10      | 2.13.45     | 2024-12-29 |
+| [Smooth Chunk Save](Mod-List#smooth-chunk-save)                   | 3.5          | 3.8         | 2024-11-28 |
+| [Sophisticated Backbacks](Mod-List#sophisticated-backpacks)       | 3.20.1.1012  | 3.21.1.1161 | 2024-12-30 |
+| [Sophisticated Core](Mod-List#sophisticated-core)                 | 0.6.3.553    | 1.0.4.820   | 2024-12-30 |
+| [Sound Physics Remastered](Mod-List#sound-physics-remastered)     | 1.1.2        | 1.4.8       | 2024-12-14 |
+| [Storage Drawers](Mod-List#storage-drawers)                       | 12.0.2       | 12.9.13     | 2024-12-11 |
+| [Straw Statues](Mod-List#straw-statues)                           | 8.0.2        | 8.0.3       | 2024-03-24 |
+| [Structure Gel API](Mod-List#structure-gel-api)                   | 2.16.0       | 2.16.2      | 2024-04.21 |
+| [Supermartijn642's Core Lib](Mod-List#supermartijn642's-core-lib) | 1.1.16       | 1.1.18      | 2024-12-29 |
+| [Supplementaries](Mod-List#supplementaries)                       | 2.8.6        | 3.1.11      | 2024-11-29 |
+| [TerraBlender](Mod-List#terrablender)                             | 3.0.1.4      | 3.0.1.7     | 2024-05-28 |
+| [Titanium](Mod-List#titanium)                                     | 3.8.27       | 3.8.32      | 2024-07-24 |
+| [Villager Names](Mod-List#villager-names)                         | 7.3          | 8.1         | 2024-07-27 |
+| [Waystones](Mod-List#waystones)                                   | 14.1.3       | 14.1.6      | 2024-10-24 |
+| [Xaero's Minimap](Mod-List#xaeros-minimap)                        | 23.9.7       | 24.7.1      | 2024-12-22 |
+| [Xaero's World Map](Mod-List#xaeros-world-map)                    | 1.37.8       | 1.39.2      | 2024-12-13 |
+| [Zeta](Mod-List#zeta)                                             | 1.0-13       | 1.0-24      | 2024-08-05 |
 
 **Note**: Some of the Macaw's mods have been updated to a new version, and this has resulted in
 changes to the block states. When migrating a world from a previous version of the modpack, you may
@@ -164,91 +164,91 @@ The following mods have been removed:
 
 The following mods have been added:
 
-- [AppleSkin](/wiki/Mod-List#appleskin)
-- [Bad Wither No Cookie](/wiki/Mod-List#bad-wither-no-cookie)
-- [Better Animations](/wiki/Mod-List#better-animations)
-- [Coffee Delight](/wiki/Mod-List#coffee-delight)
-- [Corn Delight](/wiki/Mod-List#corn-delight)
-- [Crafting Tweaks](/wiki/Mod-List#crafting-tweaks)
-- [Create Teleporters](/wiki/Mod-List#create-teleporters)
-- [Explorer's Compass](/wiki/Mod-List#explorers-compass)
-- [Forge Config Screens](/wiki/Mod-List#forge-config-screens)
-- [TACZ](/wiki/Mod-List#tacz)
-- [XNet](/wiki/Mod-List#xnet)
+- [AppleSkin](Mod-List#appleskin)
+- [Bad Wither No Cookie](Mod-List#bad-wither-no-cookie)
+- [Better Animations](Mod-List#better-animations)
+- [Coffee Delight](Mod-List#coffee-delight)
+- [Corn Delight](Mod-List#corn-delight)
+- [Crafting Tweaks](Mod-List#crafting-tweaks)
+- [Create Teleporters](Mod-List#create-teleporters)
+- [Explorer's Compass](Mod-List#explorers-compass)
+- [Forge Config Screens](Mod-List#forge-config-screens)
+- [TACZ](Mod-List#tacz)
+- [XNet](Mod-List#xnet)
 
 ## 2023-02-21
 
 This version of the modpack adds a whole host of new mods:
 
-- [Alex's Mobs](/wiki/Alexs-Mobs)
-- [Attribute Fix](/wiki/Attribute-Fix)
-- [Better Fps - Render Distance](/wiki/Better-Fps-Render-Distance)
-- [Better Villages](/wiki/Better-Villages)
-- [Bountiful](/wiki/Bountiful)
-- [Chipped](/wiki/Chipped)
-- [Chunk Sending](/wiki/Chunk-Sending)
-- [Client Crafting](/wiki/Client-Crafting)
-- [Connectivity](/wiki/Connectivity)
-- [Controlling](/wiki/Controlling)
-- [Create Confectionary](/wiki/Create-Confectionary)
-- [Create Deco](/wiki/Create-Deco)
-- [Create Enchantment Industry](/wiki/Create-Enchantment-Industry)
-- [Create Recycle Everything](/wiki/Create-Recycle-Everything)
-- [Create Slice and Dice](/wiki/Create-Slice-and-Dice)
-- [Create Stuff and Additions](/wiki/Create-Stuff-and-Additions)
-- [Create Additional Recipes](/wiki/Create-Additional-Recipes)
-- [Create Steam and Rails](/wiki/Create-Steam-and-Rails)
-- [Embeddium](/wiki/Embeddium)
-- [Embeddium Dynamic Lights](/wiki/Embeddium-Dynamic-Lights)
-- [Embeddium Extras](/wiki/Embeddium-Extras)
-- [Enchantment Descriptions](/wiki/Enchantment-Descriptions)
-- [Entity Culling](/wiki/Entity-Culling)
-- [Farmer's Delight](/wiki/Farmers-Delight)
-- [Fast Leaf Decay](/wiki/Fast-Leaf-Decay)
-- [FerriteCore](/wiki/FerriteCore)
-- [Fix GPU Memory Leak](/wiki/Fix-GPU-Memory-Leak)
-- [Food Effect Tooltips](/wiki/Food-Effect-Tooltips)
-- [Framed Blocks](/wiki/Framed-Blocks)
-- [Freecam](/wiki/Freecam)
-- [Fusion](/wiki/Fusion)
-- [Game Menu Mod Option](/wiki/Game-Menu-Mod-Option)
-- [ImmediatelyFast](/wiki/ImmediatelyFast)
-- [Immersive Paintings](/wiki/Immersive-Paintings)
-- [Jade Addons](/wiki/Jade-Addons)
-- [Just Enough Resources](/wiki/Just-Enough-Resources)
-- [Krypton Reforged](/wiki/Krypton-Reforged)
-- [Leaky Farm Leak Detection](/wiki/Leaky-Farm-Leak-Detection)
-- [Let Me Despawn](/wiki/Let-Me-Despawn)
-- [Modern Fix](/wiki/Modern-Fix)
-- [Nature's Compass](/wiki/Natures-Compass)
-- [Neruina](/wiki/Neruina)
-- [Oculus](/wiki/Oculus)
-- [Rechiseled](/wiki/Rechiseled)
-- [Rechiseled Create](/wiki/Rechiseled-Create)
-- [Recipe Essentials](/wiki/Recipe-Essentials)
-- [Searchables](/wiki/Searchables)
-- [Smooth Chunk Save](/wiki/Smooth-Chunk-Save)
-- [Sound Physics Remastered](/wiki/Sound-Physics-Remastered)
-- [Straw Statues](/wiki/Straw-Statues)
-- [TexTrue's Embeddium Options](/wiki/TexTrue's-Embeddium-Options)
-- [Villager Names](/wiki/Villager-Names)
-- [Xaero Plus](/wiki/Xaero-Plus)
+- [Alex's Mobs](Alexs-Mobs)
+- [Attribute Fix](Attribute-Fix)
+- [Better Fps - Render Distance](Better-Fps-Render-Distance)
+- [Better Villages](Better-Villages)
+- [Bountiful](Bountiful)
+- [Chipped](Chipped)
+- [Chunk Sending](Chunk-Sending)
+- [Client Crafting](Client-Crafting)
+- [Connectivity](Connectivity)
+- [Controlling](Controlling)
+- [Create Confectionary](Create-Confectionary)
+- [Create Deco](Create-Deco)
+- [Create Enchantment Industry](Create-Enchantment-Industry)
+- [Create Recycle Everything](Create-Recycle-Everything)
+- [Create Slice and Dice](Create-Slice-and-Dice)
+- [Create Stuff and Additions](Create-Stuff-and-Additions)
+- [Create Additional Recipes](Create-Additional-Recipes)
+- [Create Steam and Rails](Create-Steam-and-Rails)
+- [Embeddium](Embeddium)
+- [Embeddium Dynamic Lights](Embeddium-Dynamic-Lights)
+- [Embeddium Extras](Embeddium-Extras)
+- [Enchantment Descriptions](Enchantment-Descriptions)
+- [Entity Culling](Entity-Culling)
+- [Farmer's Delight](Farmers-Delight)
+- [Fast Leaf Decay](Fast-Leaf-Decay)
+- [FerriteCore](FerriteCore)
+- [Fix GPU Memory Leak](Fix-GPU-Memory-Leak)
+- [Food Effect Tooltips](Food-Effect-Tooltips)
+- [Framed Blocks](Framed-Blocks)
+- [Freecam](Freecam)
+- [Fusion](Fusion)
+- [Game Menu Mod Option](Game-Menu-Mod-Option)
+- [ImmediatelyFast](ImmediatelyFast)
+- [Immersive Paintings](Immersive-Paintings)
+- [Jade Addons](Jade-Addons)
+- [Just Enough Resources](Just-Enough-Resources)
+- [Krypton Reforged](Krypton-Reforged)
+- [Leaky Farm Leak Detection](Leaky-Farm-Leak-Detection)
+- [Let Me Despawn](Let-Me-Despawn)
+- [Modern Fix](Modern-Fix)
+- [Nature's Compass](Natures-Compass)
+- [Neruina](Neruina)
+- [Oculus](Oculus)
+- [Rechiseled](Rechiseled)
+- [Rechiseled Create](Rechiseled-Create)
+- [Recipe Essentials](Recipe-Essentials)
+- [Searchables](Searchables)
+- [Smooth Chunk Save](Smooth-Chunk-Save)
+- [Sound Physics Remastered](Sound-Physics-Remastered)
+- [Straw Statues](Straw-Statues)
+- [TexTrue's Embeddium Options](TexTrue's-Embeddium-Options)
+- [Villager Names](Villager-Names)
+- [Xaero Plus](Xaero-Plus)
 
 This includes the following new library mods:
 
-- [Athena](/wiki/Athena)
-- [Citadel](/wiki/Citadel)
-- [Collective](/wiki/Collective)
-- [Cupboard](/wiki/Cupboard)
-- [Library Ferret](/wiki/Library-Ferret)
-- [Kambrik](/wiki/Kambrik)
-- [Kotlin for Forge](/wiki/Kotlin-for-Forge)
-- [Puzzles Lib](/wiki/Puzzles-Lib)
-- [Resourceful Lib](/wiki/Resourceful-Lib)
+- [Athena](Athena)
+- [Citadel](Citadel)
+- [Collective](Collective)
+- [Cupboard](Cupboard)
+- [Library Ferret](Library-Ferret)
+- [Kambrik](Kambrik)
+- [Kotlin for Forge](Kotlin-for-Forge)
+- [Puzzles Lib](Puzzles-Lib)
+- [Resourceful Lib](Resourceful-Lib)
 
 ## 2024-02-20
 
-This version adds [Xaero's World Map](https://git.blakerain.com/bans-minecraft/modpack/wiki/Xaero's-World-Map) to the modpack.
+This version adds [Xaero's World Map](https://git.blakerain.com/bans-minecraft/modpackXaero's-World-Map) to the modpack.
 
 ## 2024-02-11
 
@@ -406,82 +406,82 @@ Upgraded the following mods:
 
 - [Xaero's Minimap] upgraded to v23.5.0
 
-[Advanced Peripherals]: /wiki/Advanced-Peripherals
-[Apotheosis]: /wiki/Apotheosis
-[Aquaculture 2]: /wiki/Aquaculture-2
-[Ars Elemental]: /wiki/Ars-Elemental
-[Ars Nouveau]: /wiki/Ars-Nouveau
-[Artifacts]: /wiki/Artifacts
-[AutoRegLib]: /wiki/AutoRegLib
-[Balm]: /wiki/Balm
-[BetterF3]: /wiki/BetterF3
-[Blue Skies]: /wiki/Blue-Skies
-[Bookshelf]: /wiki/Bookshelf
-[Botania]: /wiki/Botania
-[BotanyPots]: /wiki/BotanyPots
-[BotanyTrees]: /wiki/BotanyTrees
-[CC Tweaked]: /wiki/CC-Tweaked
-[Caelus API]: /wiki/Caelus-API
-[Canary]: /wiki/Canary
-[Carry On]: /wiki/Carry-On
-[Chunk Loaders]: /wiki/Chunk-Loaders
-[Cloth Config v8 API]: /wiki/Cloth-Config-v8-API
-[Clumps]: /wiki/Clumps
-[Comforts]: /wiki/Comforts
-[Crafting On A Stick]: /wiki/Crafting-On-A-Stick
-[Create Crafts & Additions]: /wiki/Create-Crafts-&-Additions
-[Create]: /wiki/Create
-[Creeper Overhaul]: /wiki/Creeper-Overhaul
-[Curios]: /wiki/Curios
-[Elytra Slot]: /wiki/Elytra-Slot
-[Gateways To Eternity]: /wiki/Gateways-To-Eternity
-[GeckoLib]: /wiki/GeckoLib
-[Guard Villagers]: /wiki/Guard-Villagers
-[Jade]: /wiki/Jade
-[Jumpy Boats]: /wiki/Jumpy-Boats
-[Just Enough Items]: /wiki/Just-Enough-Items
-[Little Logistics]: /wiki/Little-Logistics
-[MOA DECOR ART]: /wiki/MOA-DECOR-ART
-[MOA DECOR BATH]: /wiki/MOA-DECOR-BATH
-[MOA DECOR COOKERY]: /wiki/MOA-DECOR-COOKERY
-[MOA DECOR GARDEN]: /wiki/MOA-DECOR-GARDEN
-[MOA DECOR LIGHTS]: /wiki/MOA-DECOR-LIGHTS
-[MOA DECOR SCIENCE]: /wiki/MOA-DECOR-SCIENCE
-[Macaw's Bridges]: /wiki/Macaw's-Bridges
-[Macaw's Doors]: /wiki/Macaw's-Doors
-[Macaw's Fences and Walls]: /wiki/Macaw's-Fences-and-Walls
-[Macaw's Furniture]: /wiki/Macaw's-Furniture
-[Macaw's Lights and Lamps]: /wiki/Macaw's-Lights-and-Lamps
-[Macaw's Paintings]: /wiki/Macaw's-Paintings
-[Macaw's Paths and Pavings]: /wiki/Macaw's-Paths-and-Pavings
-[Macaw's Roofs]: /wiki/Macaw's-Roofs
-[Macaw's Windows]: /wiki/Macaw's-Windows
-[Mekanism Additions]: /wiki/Mekanism-Additions
-[Mekanism Generators]: /wiki/Mekanism-Generators
-[Mekanism Tools]: /wiki/Mekanism-Tools
-[Mekanism]: /wiki/Mekanism
-[Mouse Tweaks]: /wiki/Mouse-Tweaks
-[MrCrayfish's Furniture Mod]: /wiki/MrCrayfish's-Furniture-Mod
-[Naturalist]: /wiki/Naturalist
-[Oculus]: /wiki/Oculus
-[OpenStairs]: /wiki/OpenStairs
-[Patchouli]: /wiki/Patchouli
-[Placebo]: /wiki/Placebo
-[Polymorph]: /wiki/Polymorph
-[Quark]: /wiki/Quark
-[RSRequestify]: /wiki/RSRequestify
-[Refined Storage]: /wiki/Refined-Storage
-[Repair Anvil]: /wiki/Repair-Anvil
-[Resourcefulconfig]: /wiki/Resourcefulconfig
-[Rubidium]: /wiki/Rubidium
-[Storage Drawers]: /wiki/Storage-Drawers
-[Structure Gel API]: /wiki/Structure-Gel-API
-[SuperMartijn642's Config Library]: /wiki/SuperMartijn642's-Config-Library
-[SuperMartijn642's Core Lib]: /wiki/SuperMartijn642's-Core-Lib
-[TerraBlender]: /wiki/TerraBlender
-[Tool Belt]: /wiki/Tool-Belt
-[Trash Cans]: /wiki/Trash-Cans
-[TrashSlot]: /wiki/TrashSlot
-[Utamacraft]: /wiki/Utamacraft
-[Waystones]: /wiki/Waystones
-[Xaero's Minimap]: /wiki/Xaero's-Minimap
+[Advanced Peripherals]: Advanced-Peripherals
+[Apotheosis]: Apotheosis
+[Aquaculture 2]: Aquaculture-2
+[Ars Elemental]: Ars-Elemental
+[Ars Nouveau]: Ars-Nouveau
+[Artifacts]: Artifacts
+[AutoRegLib]: AutoRegLib
+[Balm]: Balm
+[BetterF3]: BetterF3
+[Blue Skies]: Blue-Skies
+[Bookshelf]: Bookshelf
+[Botania]: Botania
+[BotanyPots]: BotanyPots
+[BotanyTrees]: BotanyTrees
+[CC Tweaked]: CC-Tweaked
+[Caelus API]: Caelus-API
+[Canary]: Canary
+[Carry On]: Carry-On
+[Chunk Loaders]: Chunk-Loaders
+[Cloth Config v8 API]: Cloth-Config-v8-API
+[Clumps]: Clumps
+[Comforts]: Comforts
+[Crafting On A Stick]: Crafting-On-A-Stick
+[Create Crafts & Additions]: Create-Crafts-&-Additions
+[Create]: Create
+[Creeper Overhaul]: Creeper-Overhaul
+[Curios]: Curios
+[Elytra Slot]: Elytra-Slot
+[Gateways To Eternity]: Gateways-To-Eternity
+[GeckoLib]: GeckoLib
+[Guard Villagers]: Guard-Villagers
+[Jade]: Jade
+[Jumpy Boats]: Jumpy-Boats
+[Just Enough Items]: Just-Enough-Items
+[Little Logistics]: Little-Logistics
+[MOA DECOR ART]: MOA-DECOR-ART
+[MOA DECOR BATH]: MOA-DECOR-BATH
+[MOA DECOR COOKERY]: MOA-DECOR-COOKERY
+[MOA DECOR GARDEN]: MOA-DECOR-GARDEN
+[MOA DECOR LIGHTS]: MOA-DECOR-LIGHTS
+[MOA DECOR SCIENCE]: MOA-DECOR-SCIENCE
+[Macaw's Bridges]: Macaw's-Bridges
+[Macaw's Doors]: Macaw's-Doors
+[Macaw's Fences and Walls]: Macaw's-Fences-and-Walls
+[Macaw's Furniture]: Macaw's-Furniture
+[Macaw's Lights and Lamps]: Macaw's-Lights-and-Lamps
+[Macaw's Paintings]: Macaw's-Paintings
+[Macaw's Paths and Pavings]: Macaw's-Paths-and-Pavings
+[Macaw's Roofs]: Macaw's-Roofs
+[Macaw's Windows]: Macaw's-Windows
+[Mekanism Additions]: Mekanism-Additions
+[Mekanism Generators]: Mekanism-Generators
+[Mekanism Tools]: Mekanism-Tools
+[Mekanism]: Mekanism
+[Mouse Tweaks]: Mouse-Tweaks
+[MrCrayfish's Furniture Mod]: MrCrayfish's-Furniture-Mod
+[Naturalist]: Naturalist
+[Oculus]: Oculus
+[OpenStairs]: OpenStairs
+[Patchouli]: Patchouli
+[Placebo]: Placebo
+[Polymorph]: Polymorph
+[Quark]: Quark
+[RSRequestify]: RSRequestify
+[Refined Storage]: Refined-Storage
+[Repair Anvil]: Repair-Anvil
+[Resourcefulconfig]: Resourcefulconfig
+[Rubidium]: Rubidium
+[Storage Drawers]: Storage-Drawers
+[Structure Gel API]: Structure-Gel-API
+[SuperMartijn642's Config Library]: SuperMartijn642's-Config-Library
+[SuperMartijn642's Core Lib]: SuperMartijn642's-Core-Lib
+[TerraBlender]: TerraBlender
+[Tool Belt]: Tool-Belt
+[Trash Cans]: Trash-Cans
+[TrashSlot]: TrashSlot
+[Utamacraft]: Utamacraft
+[Waystones]: Waystones
+[Xaero's Minimap]: Xaero's-Minimap
