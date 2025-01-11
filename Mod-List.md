@@ -2603,6 +2603,126 @@ Released: 2023-11-06
 
 An elegant solution to your hoarding problem.
 
+# Refined Storage Addons
+
+```
+Mod File: refinedstorageaddons-0.10.0.jar
+Version : 0.10.0
+Released: 2023-07-05
+```
+
+https://www.curseforge.com/minecraft/mc-mods/refined-storage-addons
+
+
+# ExtraStorage
+
+```
+Mod File: ExtraStorage-1.20.1-4.0.7.jar
+Version : 4.0.7
+Released: 2024-03-09
+```
+
+https://www.curseforge.com/minecraft/mc-mods/extrastorage
+
+ExtraStorage is an addon from Refined Storage.
+
+It adds 4 levels of crafters, each of which increases the crafting speed and the number of patterns it can hold.
+
+Adds an advanced exporter/importer that has 18 slots instead of 9.
+
+It adds the disks that Reborn Storage added, moreover for each added disk its relative Storage Block and Fluid Storage Block is implemented.
+
+# EdvadLib
+
+```
+Mod File: EdivadLib-1.20.1-2.0.1.jar
+Version : 2.0.1
+Released: 2023-08-22
+```
+
+https://www.curseforge.com/minecraft/mc-mods/edivadlib
+
+Required library for [ExtraStorage](#extrastorage).
+
+
+# Extra Disks
+
+```
+Mod File: ExtraDisks-1.20.1-3.0.2.jar
+Version : 3.0.2
+Released: 2023-12-23
+```
+
+https://www.curseforge.com/minecraft/mc-mods/extra-disks
+
+Extra Disks is an add-on for [Refined Storage](https://www.curseforge.com/minecraft/mc-mods/refined-storage/) which adds much bigger item and fluid disks.
+
+# Cable Tiers
+
+```
+Mod File: cabletiers-1.20.1-1.2.2.jar
+Version : 1.2.2
+Released: 2024-02-13
+```
+
+https://www.curseforge.com/minecraft/mc-mods/cable-tiers
+
+This mod adds better Importer, Exporter, Constructor, Destructor, Disk Manipulator, Interface, Requester from Refined Storage and RSRequestify.
+
+- Elite: 9 more filter slots, 2x faster
+- Ultra: 27 more filter slots, 5x faster, stack upgrade integrated
+- Mega: 45 more filter slots, 6.5x faster, stack upgrade integrated
+
+# RSInfinityBooster
+
+```
+Mod File: RSInfinityBooster-1.20.1-1.0+41.jar
+Version : 1.0+41
+Released: 2024-10-15
+```
+
+https://www.curseforge.com/minecraft/mc-mods/rsinfinitybooster
+
+Adds Infinite Range Card and Dimension Card to Refined Storage. 
+
+
+# Refined Polymorphism
+
+```
+Mod File: refinedpolymorph-0.1.1-1.20.1.jar
+Version : 0.1.1
+Released: 2024-04-01
+```
+
+https://www.curseforge.com/minecraft/mc-mods/refined-polymorphism
+
+An add-on mod providing [Polymorph](https://www.curseforge.com/minecraft/mc-mods/polymorph) support for the Crafting and Pattern Grid from [Refined Storage](https://www.curseforge.com/minecraft/mc-mods/refined-storage), adding Polymorph's recipe selection button to these grids in order to choose between conflicting crafting recipes instead of being forced to work with only one of these conflicting recipes within RS.
+
+Also provides optional integration with [Refined Storage Addons](https://www.curseforge.com/minecraft/mc-mods/refined-storage-addons), [Reborn Storage](https://www.curseforge.com/minecraft/mc-mods/rebornstorage) and [Universal Grid](https://www.curseforge.com/minecraft/mc-mods/universal-grid).
+
+
+# Reborn Storage
+
+```
+Mod File: rebornstorage-1.20.1-5.0.7.jar
+Version : 5.0.7
+Released: 2023-11-12
+```
+
+https://www.curseforge.com/minecraft/mc-mods/rebornstorage
+
+Refined Storage add-on adding multi-block crafters and larger disks 
+
+The first thing we added was a multi-block pattern crafter. It works just the same as it did back in AE 1. 
+
+The max size is 16x16 and it must have at least one CPU and one storage block.
+
+- Adding more CPUs to the multiblock will speed the crafting up.
+- Adding more storage blocks will allow you to store more patterns.
+- Adding larger storage disks for both items & fluids
+
+
+
 
 # Repair Anvil
 
